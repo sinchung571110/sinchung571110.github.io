@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alex Lin 的個人電子名片網站，包含關於我、事蹟、技能與聯絡方式。">
+  <title>Alex Lin | Personal Card</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-light" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand magnetic" href="#home" aria-label="Alex Lin Home">
+      <span class="brand-mark">AL</span>
+      <span data-i18n="navBrand">Alex Lin</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#work" data-i18n="navWork">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="pill-button magnetic" id="langToggle" type="button" aria-label="Switch language">
+        <span class="button-icon">文</span>
+        <span id="langLabel">EN</span>
+      </button>
+      <button class="icon-button magnetic" id="themeToggle" type="button" aria-label="Toggle theme">
+        <span class="sun" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-shell" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">電子名片 | 創作者與前端工程師</p>
+        <h1 id="heroTitle" class="hero-title">
+          <span class="line" data-i18n="heroName">Alex Lin</span>
+          <span class="line accent" data-i18n="heroTagline">把介面做得像光一樣直覺。</span>
+        </h1>
+        <p class="hero-description reveal" data-i18n="heroDescription">
+          我喜歡把設計、程式與敘事揉在一起，打造有速度、有溫度，也有一點驚喜的數位體驗。
+        </p>
+        <div class="hero-actions reveal">
+          <a class="primary-button magnetic" href="#contact" data-i18n="heroCta">聯絡我</a>
+          <a class="ghost-button magnetic" href="#work" data-i18n="heroSecondary">查看事蹟</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-card tilt-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85" alt="Alex Lin 的個人形象照">
+          <div class="scan-line" aria-hidden="true"></div>
+          <div class="profile-chip">
+            <span data-i18n="heroRole">Front-End / Motion / Product</span>
+            <strong data-i18n="heroLocation">Taipei, Taiwan</strong>
+          </div>
+        </div>
+        <div class="orbit-stack" aria-hidden="true">
+          <span>UI</span>
+          <span>JS</span>
+          <span>AI</span>
+        </div>
+      </div>
+
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>DESIGN SYSTEM</span><span>GSAP MOTION</span><span>WEB EXPERIENCE</span><span>ACCESSIBLE UI</span>
+          <span>DESIGN SYSTEM</span><span>GSAP MOTION</span><span>WEB EXPERIENCE</span><span>ACCESSIBLE UI</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Profile highlights">
+      <article class="stat-card reveal">
+        <span class="stat-number" data-count="42">0</span>
+        <p data-i18n="statProjects">完成專案</p>
+      </article>
+      <article class="stat-card reveal">
+        <span class="stat-number" data-count="8">0</span>
+        <p data-i18n="statYears">年跨域經驗</p>
+      </article>
+      <article class="stat-card reveal">
+        <span class="stat-number" data-count="16">0</span>
+        <p data-i18n="statTalks">公開分享</p>
+      </article>
+      <article class="stat-card reveal">
+        <span class="stat-number" data-count="99">0</span>
+        <p data-i18n="statCoffee">杯靈感咖啡</p>
+      </article>
+    </section>
+
+    <section class="about section-shell" id="about" aria-labelledby="aboutTitle">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT</p>
+        <h2 id="aboutTitle" data-i18n="aboutTitle">關於我</h2>
+      </div>
+      <div class="about-grid">
+        <article class="feature-panel reveal">
+          <span class="panel-index">01</span>
+          <h3 data-i18n="aboutCard1Title">產品感</h3>
+          <p data-i18n="aboutCard1Text">擅長把模糊需求整理成清楚流程，讓使用者第一次打開就知道下一步。</p>
+        </article>
+        <article class="feature-panel reveal">
+          <span class="panel-index">02</span>
+          <h3 data-i18n="aboutCard2Title">互動動畫</h3>
+          <p data-i18n="aboutCard2Text">用動畫補足資訊層次，不只是漂亮，而是讓資料被理解得更快。</p>
+        </article>
+        <article class="feature-panel reveal">
+          <span class="panel-index">03</span>
+          <h3 data-i18n="aboutCard3Title">前端實作</h3>
+          <p data-i18n="aboutCard3Text">熟悉原生 JavaScript、CSS 動效、API 串接與響應式版面設計。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase section-shell" id="work" aria-labelledby="workTitle">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="workEyebrow">MILESTONES</p>
+        <h2 id="workTitle" data-i18n="workTitle">事蹟與代表作品</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal tilt-card">
+          <span class="year">2026</span>
+          <h3 data-i18n="work1Title">Nova Dashboard</h3>
+          <p data-i18n="work1Text">設計並開發 SaaS 分析儀表板，將關鍵數據整理成即時動畫圖卡。</p>
+        </article>
+        <article class="timeline-item reveal tilt-card">
+          <span class="year">2025</span>
+          <h3 data-i18n="work2Title">Motion Identity Lab</h3>
+          <p data-i18n="work2Text">替新創品牌建立互動規範，讓網站、簡報與社群貼文有一致動態節奏。</p>
+        </article>
+        <article class="timeline-item reveal tilt-card">
+          <span class="year">2024</span>
+          <h3 data-i18n="work3Title">City Light Map</h3>
+          <p data-i18n="work3Text">以純前端技術製作城市探索頁，結合地圖、濾鏡與捲動式敘事。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills section-shell" aria-labelledby="skillsTitle">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="skillsEyebrow">SIGNAL</p>
+        <h2 id="skillsTitle" data-i18n="skillsTitle">技能頻譜</h2>
+      </div>
+      <div class="skill-board">
+        <div class="skill-meter reveal" style="--value: 94">
+          <span>JavaScript</span>
+          <strong>94%</strong>
+        </div>
+        <div class="skill-meter reveal" style="--value: 91">
+          <span>CSS Motion</span>
+          <strong>91%</strong>
+        </div>
+        <div class="skill-meter reveal" style="--value: 86">
+          <span>UI Design</span>
+          <strong>86%</strong>
+        </div>
+        <div class="skill-meter reveal" style="--value: 82">
+          <span>Storytelling</span>
+          <strong>82%</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-shell" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-card reveal">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">CONTACT</p>
+          <h2 id="contactTitle" data-i18n="contactTitle">讓我們把點子做成作品。</h2>
+          <p data-i18n="contactText">目前開放接案、產品顧問與前端互動設計合作。寄信或從社群找到我都可以。</p>
+        </div>
+        <div class="contact-links">
+          <a class="magnetic" href="mailto:alex.lin@example.com">alex.lin@example.com</a>
+          <a class="magnetic" href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="magnetic" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="magnetic" href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerText">© 2026 Alex Lin. Built with native HTML, CSS and JavaScript.</p>
+  </footer>
+</body>
+</html>
